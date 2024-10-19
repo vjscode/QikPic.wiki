@@ -1,0 +1,1 @@
+Content about taking the photo, editing it, tagging etc goes in here
